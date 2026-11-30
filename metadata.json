@@ -1,0 +1,8 @@
+{
+  "name": "Twist Factory",
+  "description": "Studio sản xuất phim hoạt hình ngắn dọc 9:16 tích hợp Google Gemini viết kịch bản có cú twist, lồng tiếng cục bộ, Remotion và FFmpeg.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
